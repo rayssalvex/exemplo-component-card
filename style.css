@@ -1,0 +1,94 @@
+:root {
+  --bebas-font: 'Bebas Neue', sans-serif;
+  --branco: #fff;
+}
+
+body {
+  background-color: #f9f9f9;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  text-align: center;
+  margin: 60px 0;
+}
+
+.app h1 {
+  margin-top: 60px;
+  margin-bottom: 20px;
+  font-family: var(--bebas-font);
+  font-weight: 300;
+  font-size: 42px;
+}
+
+.country-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.country-card {
+  position: relative;
+  width: 200px;
+  height: 270px;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+.country-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.4s ease;
+}
+
+.country-card:hover .country-image {
+  transform: scale(1.05);
+}
+
+.landmarks-container {
+  position: absolute;
+  bottom: -100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  color: var(--branco);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  padding: 10px;
+  box-sizing: border-box;
+  opacity: 0;
+  transition: all 0.5s ease;
+}
+
+.country-card:hover .landmarks-container {
+  bottom: 0;
+  opacity: 1;
+}
+
+.landmarks-container h3 {
+  font-family: var(--bebas-font);
+  font-weight: 400;
+  margin: 0 0 10px 0;
+  font-size: 24px;
+}
+
+.landmarks-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.landmarks-container li {
+  margin: 5px 0;
+  font-size: 14px;
+}
